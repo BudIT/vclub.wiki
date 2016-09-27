@@ -1,11 +1,3 @@
-### Наменование ветки
-
-```
-feature/branch_name/your_name
-fix/branch_name/your_name
-support/branch_name/your_name
-```
-
 ### Релиз ветки
 
 1. `npm run lint`
