@@ -1,4 +1,10 @@
-# Разработка компонентов
+### Components vs Shared Components vs Views
+
+Разницу легче всего понять на примерах:
+
+1. Shared Component - кнопка, которая используется везде в проекте
+2. Component - ?
+3. View - ?
 
 ## Разработка views
 
