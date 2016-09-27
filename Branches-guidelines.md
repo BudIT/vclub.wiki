@@ -1,8 +1,8 @@
 ### Релиз ветки
-
-1. `npm run lint`
-2. `npm run test`
-3. `git rebase master` (не забудьте потом сделать `npm install`) 
-4. Убрать `in process` (если он был у ветки ранее) label у PR
-5. Поставить `Needs review` label у PR
-6. Сообщить наставнику любым удобным способом :)
+1. `git rebase origin/master`
+2. `npm run lint`
+3. `npm run test`
+4. `git push origin master`
+5. Убрать `in process` (если он был у ветки ранее) label у PR
+6. Поставить `Needs review` label у PR
+7. Сообщить наставнику любым удобным способом :)
