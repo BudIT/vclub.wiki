@@ -1,7 +1,7 @@
 # Правила разработки react-компонентов
 
 1. Предпочитаем stateless function компоненты
-2. Используем `recompose` библиотеку для "зарядки" stateless компонентов.
+2. Используем [`recompose`](https://www.youtube.com/watch?v=zD_judE-bXk) библиотеку для "зарядки" stateless компонентов.
 3. Обязательно описываем propTypes (eslint на страже!)
 
 
